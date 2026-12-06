@@ -37,61 +37,67 @@
     <meta name="twitter:image" content="https://taxivilches.es/2.avif">
 
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": ["LocalBusiness", "TaxiService"],
-          "@id": "https://taxivilches.es/#negocio",
-          "name": "Taxi Vilches",
-          "url": "https://taxivilches.es/",
-          "telephone": "+34661713794",
-          "image": "https://taxivilches.es/2.avif",
-          "description": "Taxi Vilches ofrece servicios de transporte de pasajeros desde Vilches, Jaén.",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Vilches",
-            "addressRegion": "Jaén",
-            "addressCountry": "ES"
-          },
-          "areaServed": [
-             "Vilches",
-             "Linares",
-             "Estación Linares-Baeza",
-             "Arquillos",
-             "Navas de San Juan",
-             "La Carolina",
-             "Úbeda",
-             "Baeza",
-             "Jaén",
-             "Provincia de Jaén"
-            ],
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday", "Tuesday", "Wednesday", "Thursday",
-              "Friday", "Saturday", "Sunday"
-            ],
-            "opens": "00:00",
-            "closes": "23:59"
-          }
-        },
-        {
-          "@type": "WebSite",
-          "@id": "https://taxivilches.es/#website",
-          "url": "https://taxivilches.es/",
-          "name": "Taxi Vilches",
-          "inLanguage": "es-ES"
-        }
+      "@type": "TaxiService",
+      "@id": "https://taxivilches.es/#negocio",
+      "name": "Taxi Vilches",
+      "url": "https://taxivilches.es/",
+      "telephone": "+34661713794",
+      "image": "https://taxivilches.es/2.avif",
+      "description": "Servicio de taxi en Vilches, Jaén. Traslados locales, hospitales, estaciones, aeropuertos y viajes nacionales.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Vilches",
+        "addressRegion": "Jaén",
+        "addressCountry": "ES"
+      },
+      "areaServed": [
+        "Vilches",
+        "Linares",
+        "Estación Linares-Baeza",
+        "Arquillos",
+        "Navas de San Juan",
+        "La Carolina",
+        "Úbeda",
+        "Baeza",
+        "Jaén",
+        "Provincia de Jaén"
       ],
-          "serviceType": [
-             "Taxi 24 horas",
-             "Traslados a aeropuertos",
-             "Transporte de pacientes",
-             "Viajes nacionales"
-      ]
+      "serviceType": [
+        "Taxi 24 horas",
+        "Traslados a aeropuertos",
+        "Traslados a hospitales",
+        "Traslados a estaciones",
+        "Viajes nacionales"
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://taxivilches.es/#website",
+      "url": "https://taxivilches.es/",
+      "name": "Taxi Vilches",
+      "inLanguage": "es-ES"
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         :root {
@@ -973,35 +979,125 @@
         </div>
     </section>
     
-    <section id="preguntas-frecuentes">
-  <h2>Preguntas frecuentes sobre el servicio de taxi en Vilches</h2>
+    <section id="preguntas-frecuentes"
+         itemscope
+         itemtype="https://schema.org/FAQPage">
 
-  <div>
-    <details>
-      <summary><strong>¿Cómo puedo reservar un taxi en Vilches de madrugada o con antelación?</strong></summary>
-      <p>Puedes llamar directamente o escribir por WhatsApp al <a href="tel:+34661713794">661 71 37 94</a> las 24 horas. Para viajes a aeropuertos, estaciones de tren o citas médicas tempranas, se recomienda reservar con antelación para garantizar la recogida puntual en tu puerta.</p>
-    </details>
+    <div class="titulo">
+        <h2>Preguntas frecuentes sobre el servicio de taxi en Vilches</h2>
+    </div>
 
-    <details>
-      <summary><strong>¿Qué formas de pago se aceptan?</strong></summary>
-      <p>Puedes abonar tu trayecto en efectivo o mediante pago electrónico (Tarjeta o Bizum) cómodo y rápido. Consulta al hacer tu reserva si necesitas factura para empresa o seguro médico.</p>
-    </details>
+    <div>
 
-    <details>
-      <summary><strong>¿El vehículo dispone de espacio suficiente para maletas o equipaje de viaje?</strong></summary>
-      <p>Sí. El servicio se realiza en un <strong>Toyota Corolla Sedan 140H</strong>, un vehículo amplio con maletero de gran capacidad ideal para traslados a aeropuertos, estaciones o viajes nacionales con equipaje.</p>
-    </details>
+        <details itemscope
+                 itemprop="mainEntity"
+                 itemtype="https://schema.org/Question">
 
-    <details>
-      <summary><strong>¿Realizáis traslados desde Vilches a hospitales o estaciones de tren?</strong></summary>
-      <p>Sí, realizamos trayectos habituales a la <strong>Estación de Linares-Baeza</strong>, al <strong>Hospital San Agustín de Linares</strong> y al <strong>Hospital Universitario de Jaén</strong>, adaptándonos al horario de tu tren o consulta médica.</p>
-    </details>
+            <summary itemprop="name">
+                ¿Cómo puedo reservar un taxi en Vilches de madrugada o con antelación?
+            </summary>
 
-    <details>
-      <summary><strong>¿Se admiten mascotas o sillas infantiles?</strong></summary>
-      <p>Sí, previo aviso al realizar la reserva por teléfono o WhatsApp al <a href="tel:+34661713794">661 71 37 94</a> para preparar el vehículo según tus necesidades. Algunas mascotas pueden ser excluidas por diferentes motivos.</p>
-    </details>
-  </div>
+            <div itemscope
+                 itemprop="acceptedAnswer"
+                 itemtype="https://schema.org/Answer">
+
+                <p itemprop="text">
+                    Puedes llamar directamente o escribir por WhatsApp
+                    al 661 71 37 94. Para viajes a aeropuertos,
+                    estaciones de tren o citas médicas tempranas,
+                    se recomienda reservar con antelación para
+                    garantizar la recogida puntual.
+                </p>
+
+            </div>
+        </details>
+
+        <details itemscope
+                 itemprop="mainEntity"
+                 itemtype="https://schema.org/Question">
+
+            <summary itemprop="name">
+                ¿Qué formas de pago se aceptan?
+            </summary>
+
+            <div itemscope
+                 itemprop="acceptedAnswer"
+                 itemtype="https://schema.org/Answer">
+
+                <p itemprop="text">
+                    Puedes abonar tu trayecto en efectivo,
+                    tarjeta o Bizum. Consulta las condiciones
+                    al realizar tu reserva.
+                </p>
+
+            </div>
+        </details>
+
+        <details itemscope
+                 itemprop="mainEntity"
+                 itemtype="https://schema.org/Question">
+
+            <summary itemprop="name">
+                ¿El vehículo dispone de espacio suficiente para maletas?
+            </summary>
+
+            <div itemscope
+                 itemprop="acceptedAnswer"
+                 itemtype="https://schema.org/Answer">
+
+                <p itemprop="text">
+                    Sí. El servicio se realiza en un Toyota Corolla
+                    Sedan 140H, con maletero adecuado para traslados
+                    a aeropuertos, estaciones y viajes nacionales.
+                </p>
+
+            </div>
+        </details>
+
+        <details itemscope
+                 itemprop="mainEntity"
+                 itemtype="https://schema.org/Question">
+
+            <summary itemprop="name">
+                ¿Realizas traslados desde Vilches a hospitales o estaciones de tren?
+            </summary>
+
+            <div itemscope
+                 itemprop="acceptedAnswer"
+                 itemtype="https://schema.org/Answer">
+
+                <p itemprop="text">
+                    Sí. Realizo traslados desde Vilches a la Estación
+                    de Linares-Baeza, al Hospital San Agustín de Linares
+                    y al Hospital Universitario de Jaén.
+                </p>
+
+            </div>
+        </details>
+
+        <details itemscope
+                 itemprop="mainEntity"
+                 itemtype="https://schema.org/Question">
+
+            <summary itemprop="name">
+                ¿Se admiten mascotas o sillas infantiles?
+            </summary>
+
+            <div itemscope
+                 itemprop="acceptedAnswer"
+                 itemtype="https://schema.org/Answer">
+
+                <p itemprop="text">
+                    Sí, previa consulta al realizar la reserva
+                    por teléfono o WhatsApp al 661 71 37 94,
+                    para preparar el vehículo según tus necesidades. 
+                    Algunas mascotas pueden ser excluidas por diferentes motivos.
+                </p>
+
+            </div>
+        </details>
+
+    </div>
 </section>
 
 
